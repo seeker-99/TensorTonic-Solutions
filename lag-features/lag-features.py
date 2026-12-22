@@ -11,3 +11,4 @@ def lag_features(series: list, lags: list) -> list:
             temp.append(lag_x)
         result.append(temp)
     return result
+    # return [[series[i - j] for j in lags] for i in range(max(lags), len(series))]
